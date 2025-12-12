@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1765504472 source:c:\c;c++ projects\hash table + binary tree\main.c
+	<ctype.h>
+	<stdbool.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
