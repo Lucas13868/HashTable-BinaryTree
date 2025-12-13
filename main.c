@@ -73,9 +73,20 @@ int main()
         scanf("%c", &answer);
 
         if (answer != '1') {
-            printf("\nArvore %c\n", toupper(answer));
-            int index = tolower(answer) - 'a';
-            print_tree(table[index], 0);
+            if (isalpha(answer)) {
+                int index = tolower(answer) - 'a';
+                if (table[index] == NULL) {
+                    printf("\nNenhuma palavra na arvore %c!\n", toupper(answer));
+                }
+                else {
+                    printf("\nArvore %c\n", toupper(answer));
+
+                    print_tree(table[index], 0);
+                }
+            }
+            else {
+                printf("\nCaractere invalido!\n");
+            }
         }
 
         buffer_clean();
