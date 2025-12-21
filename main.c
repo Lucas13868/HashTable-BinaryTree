@@ -43,7 +43,6 @@ int main()
 
     //INSERIR PALAVRAS NA BASE DE DADOS
     do {
-        printf("\nTable_size = %d\n", table_size);
         printf("Insira uma palavra na base de dados (\"out\" para encerrar): ");
         read_text(word, LENGTH);
 
@@ -239,7 +238,6 @@ bool redimens(void) {
     memcpy(tmp_table, table, table_size * sizeof(node));
 
     table_size *= 2;
-    printf("\n%d ", table_size);
     table = realloc(table, table_size * sizeof(node));
     if (table == NULL) {
         return false;
@@ -258,7 +256,6 @@ bool redimens(void) {
     }
 
     unload(tmp_table, table_size / 2);
-    printf("%d\n", table_size);
     return true;
 }
 
